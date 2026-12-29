@@ -28,7 +28,19 @@ InsightIQ transforms raw sales data into meaningful business insights through th
    - Identified sales trends.
    - Evaluated business performance.
    - Generated business recommendations.
+     
+## Tech Stack Used
 
+| Technology | Tools / Libraries | Usage |
+|---|---|---|
+| Programming Language | Python | Data cleaning and preprocessing |
+| Data Analysis | Pandas, NumPy | Data manipulation and analysis |
+| Database | MySQL | Data storage and management |
+| Query Language | SQL | Business data analysis |
+| Data Visualization | Microsoft Power BI | Interactive dashboards and reports |
+| Version Control | Git | Tracking project changes |
+| Repository Hosting | GitHub | Project hosting and documentation |
+| Data Source | Kaggle Global Superstore Dataset | Sales data for analysis |
 ### Workflow Architecture
 
 Raw Dataset → Python Data Cleaning → MySQL Analysis → Power BI Dashboard → Business Insights
