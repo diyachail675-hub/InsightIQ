@@ -61,6 +61,6 @@ The conceptual ER diagram represents the main entities and their relationships:
 ![InsightIQ Project Workflow](https://github.com/user-attachments/assets/1c545516-fc38-4a06-847d-670bc9d614f0)
 ## Power BI Dashboard Preview
 
-![InsightIQ Power BI Dashboard](PowerBI_Dashboard/Screenshot%202026-12-29%20122741.png)
+[📄 View Full Power BI Dashboard (PDF)](PowerBI_Dashboard/InsightIQ_Dashboard.pdf)
 
 
