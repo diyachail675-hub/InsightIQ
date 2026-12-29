@@ -44,10 +44,8 @@ The conceptual ER diagram represents the main entities and their relationships:
 - OrderDetails
 
 **Note:** The current MySQL implementation uses a single `sales` table. The ER diagram represents a conceptual data model, not the current physical database schema.
-### InsightIQ – Project Workflow
+### InsightIQ – Project Workflow and ER Diagram
 
 ![InsightIQ Project Workflow](https://github.com/user-attachments/assets/1c545516-fc38-4a06-847d-670bc9d614f0)
 
-### InsightIQ – ER Diagram
 
-![InsightIQ ER Diagram](https://github.com/user-attachments/assets/4adba4aa-dcf1-42fc-8f2b-b2430464c621)
